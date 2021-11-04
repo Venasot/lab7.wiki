@@ -11,8 +11,7 @@ ID| Scenario Title |Status| Scenario |Remarks |
 3| The appearance of pictures |Pass | When the page is rendered, the image appears normally.| Images appear clearly on the page and can be toggled left and right.|  
 4| Startup to login |Pass | The user enters the user name and password to log in.| Return to the original page after successful login.|  
 5| Startup to click on 'my account'  | Pass| The page works fine, and my account page is about to appear in front of users.|Have some time to buffer.|
-6| Startup to click on 'order' | Pass| Your order page appears, showing what the user purchased, the time, price, logistics status, and so on.| There is some discrepancy in the figures on commodity prices.
-|  
+6| Startup to click on 'order' | Pass| Your order page appears, showing what the user purchased, the time, price, logistics status, and so on.| There is some discrepancy in the figures on commodity prices.|  
 7| Click on the 'watch' | Pass| A new watch appears on the web page, which indicates the price of each watch. Click the picture to enter the purchase page.| Information about the brand exists at the bottom of the page.|  
 
 
